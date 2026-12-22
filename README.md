@@ -8,4 +8,4 @@ Nothing to fill in: on first start SolidPing generates the session signing key a
 
 ICMP (ping) checks may need root: remove `--user 99:100` from Extra Parameters if you use them.
 
-Support: https://github.com/fclairamb/solidping/issues
+Support: https://github.com/solidping/solidping/issues
