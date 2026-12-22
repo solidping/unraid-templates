@@ -1,7 +1,7 @@
 <Container version="2">
   <Name>solidping</Name>
-  <Repository>ghcr.io/fclairamb/solidping:latest</Repository>
-  <Registry>https://github.com/fclairamb/solidping/pkgs/container/solidping</Registry>
+  <Repository>ghcr.io/solidping/solidping:latest</Repository>
+  <Registry>https://github.com/solidping/solidping/pkgs/container/solidping</Registry>
   <Network>bridge</Network>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
